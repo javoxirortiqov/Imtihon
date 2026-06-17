@@ -34,3 +34,12 @@ class Order(models.Model):
 
     def __str__(self):
         return f"{self.customer.name} - {self.book.title} ({self.quantity} dona)"
+
+class Telefon(models.Model):
+    nomi = models.CharField(max_length=245)
+    rusumi = models.CharField(max_length=245)
+    hotira = models.CharField(max_length=245)
+    operativka = models.CharField(max_length=245)
+
+    def __str__(self):
+        return self.nomi
